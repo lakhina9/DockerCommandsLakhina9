@@ -1,0 +1,9 @@
+
+{
+  "name": "Docker in Codespaces",
+  "features": {
+    "docker-in-docker": {
+      "version": "latest"
+    }
+  }
+}
